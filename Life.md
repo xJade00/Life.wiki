@@ -14,7 +14,12 @@ public class Methods {
   public static void main(String[] args) {
     Parser parser = new Parser();
     parser.register(new Methods());
-    parser.execute("Test.life", new String[] {"And this prints from args[0]!", "4", "3"});
+    parser.execute("Test.life", new String[] 
+        {
+          "And this prints from args[0]!", // Index 0
+          "4", // Index 1
+          "3" // Index 2
+        }); // Spread out to get rid of the scroll bar
   }
   
   @LifeExecutable
