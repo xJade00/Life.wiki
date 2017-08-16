@@ -13,7 +13,7 @@ public class Methods {
  
   public static void main(String[] args) {
     Parser parser = new Parser();
-    parser.register(new Methods());
+    parser.register(Methods.class);
     parser.execute("Test.life", new String[] 
         {
           "And this prints from args[0]!", // Index 0
